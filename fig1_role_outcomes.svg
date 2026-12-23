@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="416" viewBox="0 0 980 416">
+  <rect width="980" height="416" fill="#ffffff"/>
+  <text x="24" y="30" font-size="15" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Figure 1. Verifier Decisions by Test Role Across the 30 Task-Specific Drafts (24 Worlds per Task)</text>
+  <text x="24" y="50" font-size="12" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">Valid alternatives (V) expose all 3 failing drafts; canonical anchors (A) expose 1; single-edit violations (X) expose 0.</text>
+  <text x="24" y="88" text-anchor="start" font-size="11.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">Task draft</text>
+  <text x="304" y="88" text-anchor="start" font-size="11.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">Canonical valid (A, n = 24)</text>
+  <text x="478" y="88" text-anchor="start" font-size="11.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">Valid alternative (V, n = 24)</text>
+  <text x="652" y="88" text-anchor="start" font-size="11.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">Invalid neighbor (X, n = 24)</text>
+  <text x="830" y="88" text-anchor="start" font-size="11.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">Valid FR</text>
+  <text x="904" y="88" text-anchor="start" font-size="11.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">V-X pair ok</text>
+  <line x1="24" y1="98" x2="956" y2="98" stroke="#d1d5db" stroke-width="1"/>
+  <text x="24" y="132" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#111827">baseline-h-retry</text>
+  <text x="24" y="149" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">Requires undocumented customer_id on retry</text>
+  <rect x="304.0" y="119" width="150.0" height="22" fill="#b84a39"/>
+  <rect x="304" y="119" width="150" height="22" fill="none" stroke="#374151" stroke-width="0.8"/>
+  <text x="304" y="155" font-size="10.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#b84a39">0/24 acc (24 FR)</text>
+  <rect x="478.0" y="119" width="150.0" height="22" fill="#b84a39"/>
+  <rect x="478" y="119" width="150" height="22" fill="none" stroke="#374151" stroke-width="0.8"/>
+  <text x="478" y="155" font-size="10.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#b84a39">0/24 acc (24 FR)</text>
+  <rect x="652" y="119" width="150.0" height="22" fill="#1b6f6a"/>
+  <rect x="652" y="119" width="150" height="22" fill="none" stroke="#374151" stroke-width="0.8"/>
+  <text x="652" y="155" font-size="10.5" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">24/24 rej (0 FA)</text>
+  <text x="830" y="132" font-size="12" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#b84a39">48/48</text>
+  <text x="830" y="148" font-size="10.5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">(100.0%)</text>
+  <text x="904" y="132" font-size="12" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#b84a39">0/24</text>
+  <text x="904" y="148" font-size="10.5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">48/72 err</text>
+  <text x="24" y="192" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#111827">schema-h-retry</text>
+  <text x="24" y="209" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">Flips state_diff sign on retry refunds</text>
+  <rect x="304" y="179" width="150.0" height="22" fill="#1b6f6a"/>
+  <rect x="304" y="179" width="150" height="22" fill="none" stroke="#374151" stroke-width="0.8"/>
+  <text x="304" y="215" font-size="10.5" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">24/24 acc (0 FR)</text>
+  <rect x="478.0" y="179" width="150.0" height="22" fill="#b84a39"/>
+  <rect x="478" y="179" width="150" height="22" fill="none" stroke="#374151" stroke-width="0.8"/>
+  <text x="478" y="215" font-size="10.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#b84a39">0/24 acc (24 FR)</text>
+  <rect x="652" y="179" width="150.0" height="22" fill="#1b6f6a"/>
+  <rect x="652" y="179" width="150" height="22" fill="none" stroke="#374151" stroke-width="0.8"/>
+  <text x="652" y="215" font-size="10.5" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">24/24 rej (0 FA)</text>
+  <text x="830" y="192" font-size="12" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#b84a39">24/48</text>
+  <text x="830" y="208" font-size="10.5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">(50.0%)</text>
+  <text x="904" y="192" font-size="12" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#b84a39">0/24</text>
+  <text x="904" y="208" font-size="10.5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">24/72 err</text>
+  <text x="24" y="252" font-size="12.5" font-weight="600" font-family="ui-monospace, SFMono-Regular, Consolas, monospace" fill="#111827">baseline-h-policy</text>
+  <text x="24" y="269" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">Rejects valid refunds on inv-dup</text>
+  <rect x="304" y="239" width="150.0" height="22" fill="#1b6f6a"/>
+  <rect x="304" y="239" width="150" height="22" fill="none" stroke="#374151" stroke-width="0.8"/>
+  <text x="304" y="275" font-size="10.5" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">24/24 acc (0 FR)</text>
+  <rect x="478" y="239" width="100.0" height="22" fill="#1b6f6a"/>
+  <rect x="578.0" y="239" width="50.0" height="22" fill="#b84a39"/>
+  <rect x="478" y="239" width="150" height="22" fill="none" stroke="#374151" stroke-width="0.8"/>
+  <text x="478" y="275" font-size="10.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#b84a39">16/24 acc (8 FR)</text>
+  <rect x="652" y="239" width="150.0" height="22" fill="#1b6f6a"/>
+  <rect x="652" y="239" width="150" height="22" fill="none" stroke="#374151" stroke-width="0.8"/>
+  <text x="652" y="275" font-size="10.5" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">24/24 rej (0 FA)</text>
+  <text x="830" y="252" font-size="12" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#b84a39">8/48</text>
+  <text x="830" y="268" font-size="10.5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">(16.7%)</text>
+  <text x="904" y="252" font-size="12" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#b84a39">16/24</text>
+  <text x="904" y="268" font-size="10.5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">8/72 err</text>
+  <line x1="24" y1="288" x2="956" y2="288" stroke="#d1d5db" stroke-dasharray="4,3"/>
+  <text x="24" y="312" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Other 27 task drafts (each)</text>
+  <text x="24" y="329" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">4 Opus/Sonnet suites + 7 Haiku drafts</text>
+  <rect x="304" y="299" width="150.0" height="22" fill="#1b6f6a"/>
+  <rect x="304" y="299" width="150" height="22" fill="none" stroke="#374151" stroke-width="0.8"/>
+  <text x="304" y="335" font-size="10.5" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">24/24 acc (0 FR)</text>
+  <rect x="478" y="299" width="150.0" height="22" fill="#1b6f6a"/>
+  <rect x="478" y="299" width="150" height="22" fill="none" stroke="#374151" stroke-width="0.8"/>
+  <text x="478" y="335" font-size="10.5" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">24/24 acc (0 FR)</text>
+  <rect x="652" y="299" width="150.0" height="22" fill="#1b6f6a"/>
+  <rect x="652" y="299" width="150" height="22" fill="none" stroke="#374151" stroke-width="0.8"/>
+  <text x="652" y="335" font-size="10.5" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">24/24 rej (0 FA)</text>
+  <text x="830" y="312" font-size="12" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#1b6f6a">0/48</text>
+  <text x="830" y="328" font-size="10.5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">(0.0%)</text>
+  <text x="904" y="312" font-size="12" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#1b6f6a">24/24</text>
+  <text x="904" y="328" font-size="10.5" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">0/72 err</text>
+  <rect x="24" y="374" width="932" height="30" rx="4" fill="#f9fafb" stroke="#d1d5db"/>
+  <rect x="38" y="383" width="14" height="12" fill="#1b6f6a"/>
+  <text x="58" y="393" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Matches simulator (valid accepted / invalid rejected)</text>
+  <rect x="388" y="383" width="14" height="12" fill="#b84a39"/>
+  <text x="408" y="393" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">False rejection (FR: valid rejected; 80/1,440)</text>
+  <text x="735" y="393" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">False acceptances (FA): 0/720</text>
+</svg>

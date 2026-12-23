@@ -1,0 +1,189 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="466" viewBox="0 0 980 466">
+  <rect width="980" height="466" fill="#ffffff"/>
+  <text x="24" y="28" font-size="15" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Figure 3. Exact Finite-Bank Error Detection Across Check Budgets (Haiku Suites; FA = 0/720, so Any Error = FR)</text>
+  <text x="24" y="48" font-size="12" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">Every plotted curve is an exact rational probability; Arms B and C coincide at all 7 budgets. Opus and Sonnet suites sit at 0 on fresh arms.</text>
+  <text x="68" y="72" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Panel A: baseline-h (56/360 fresh FR: 24 retry A, 24 retry V, 8 policy V)</text>
+  <rect x="68" y="84" width="390" height="256" fill="none" stroke="#374151" stroke-width="1"/>
+  <line x1="64" y1="340.0" x2="68" y2="340.0" stroke="#374151"/>
+  <text x="60" y="344.0" text-anchor="end" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">0.00</text>
+  <line x1="68" y1="276.0" x2="458" y2="276.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="64" y1="276.0" x2="68" y2="276.0" stroke="#374151"/>
+  <text x="60" y="280.0" text-anchor="end" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">0.25</text>
+  <line x1="68" y1="212.0" x2="458" y2="212.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="64" y1="212.0" x2="68" y2="212.0" stroke="#374151"/>
+  <text x="60" y="216.0" text-anchor="end" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">0.50</text>
+  <line x1="68" y1="148.0" x2="458" y2="148.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="64" y1="148.0" x2="68" y2="148.0" stroke="#374151"/>
+  <text x="60" y="152.0" text-anchor="end" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">0.75</text>
+  <line x1="64" y1="84.0" x2="68" y2="84.0" stroke="#374151"/>
+  <text x="60" y="88.0" text-anchor="end" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">1.00</text>
+  <text x="18" y="212" text-anchor="middle" font-size="12" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827" transform="rotate(-90 18 212)">P(detect at least 1 error)</text>
+  <line x1="150.11" y1="84" x2="150.11" y2="340" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="68.0" y1="340" x2="68.0" y2="344" stroke="#374151"/>
+  <text x="68.0" y="357" text-anchor="middle" font-size="11" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">2</text>
+  <line x1="88.53" y1="340" x2="88.53" y2="344" stroke="#374151"/>
+  <text x="88.53" y="357" text-anchor="middle" font-size="11" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">4</text>
+  <line x1="109.05" y1="340" x2="109.05" y2="344" stroke="#374151"/>
+  <text x="109.05" y="357" text-anchor="middle" font-size="11" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">6</text>
+  <line x1="150.11" y1="340" x2="150.11" y2="344" stroke="#374151"/>
+  <text x="150.11" y="357" text-anchor="middle" font-size="11" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">10</text>
+  <line x1="211.68" y1="340" x2="211.68" y2="344" stroke="#374151"/>
+  <text x="211.68" y="357" text-anchor="middle" font-size="11" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">16</text>
+  <line x1="293.79" y1="340" x2="293.79" y2="344" stroke="#374151"/>
+  <text x="293.79" y="357" text-anchor="middle" font-size="11" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">24</text>
+  <line x1="458.0" y1="340" x2="458.0" y2="344" stroke="#374151"/>
+  <text x="458.0" y="357" text-anchor="middle" font-size="11" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">40</text>
+  <text x="263" y="376" text-anchor="middle" font-size="12" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Checks per suite (budget b)</text>
+  <polyline fill="none" stroke="#1f4e79" stroke-width="2" points="68.0,338.42 88.53,336.85 109.05,335.27 150.11,332.12 211.68,327.4 293.79,321.1 458.0,308.49"/>
+  <circle cx="68.0" cy="338.42" r="3.0" fill="#1f4e79"/>
+  <circle cx="88.53" cy="336.85" r="3.0" fill="#1f4e79"/>
+  <circle cx="109.05" cy="335.27" r="3.0" fill="#1f4e79"/>
+  <circle cx="150.11" cy="332.12" r="3.0" fill="#1f4e79"/>
+  <circle cx="211.68" cy="327.4" r="3.0" fill="#1f4e79"/>
+  <circle cx="293.79" cy="321.1" r="3.0" fill="#1f4e79"/>
+  <circle cx="458.0" cy="308.49" r="3.0" fill="#1f4e79"/>
+  <polyline fill="none" stroke="#4b5563" stroke-width="1.9" stroke-dasharray="3,3" points="68.0,305.08 88.53,270.68 109.05,240.51 150.11,185.22 211.68,140.77 293.79,108.28 458.0,87.95"/>
+  <circle cx="68.0" cy="305.08" r="2.8" fill="#4b5563"/>
+  <circle cx="88.53" cy="270.68" r="2.8" fill="#4b5563"/>
+  <circle cx="109.05" cy="240.51" r="2.8" fill="#4b5563"/>
+  <circle cx="150.11" cy="185.22" r="2.8" fill="#4b5563"/>
+  <circle cx="211.68" cy="140.77" r="2.8" fill="#4b5563"/>
+  <circle cx="293.79" cy="108.28" r="2.8" fill="#4b5563"/>
+  <circle cx="458.0" cy="87.95" r="2.8" fill="#4b5563"/>
+  <polyline fill="none" stroke="#8a6d3b" stroke-width="2" points="68.0,285.53 88.53,237.03 109.05,194.49 150.11,127.31 211.68,102.03 293.79,87.77 458.0,84.1"/>
+  <circle cx="68.0" cy="285.53" r="3.0" fill="#8a6d3b"/>
+  <circle cx="88.53" cy="237.03" r="3.0" fill="#8a6d3b"/>
+  <circle cx="109.05" cy="194.49" r="3.0" fill="#8a6d3b"/>
+  <circle cx="150.11" cy="127.31" r="3.0" fill="#8a6d3b"/>
+  <circle cx="211.68" cy="102.03" r="3.0" fill="#8a6d3b"/>
+  <circle cx="293.79" cy="87.77" r="3.0" fill="#8a6d3b"/>
+  <circle cx="458.0" cy="84.1" r="3.0" fill="#8a6d3b"/>
+  <polyline fill="none" stroke="#6b4c9a" stroke-width="2" points="68.0,283.51 88.53,231.85 109.05,185.01 150.11,105.8 211.68,92.42 293.79,84.92 458.0,84.01"/>
+  <circle cx="68.0" cy="283.51" r="3.0" fill="#6b4c9a"/>
+  <circle cx="88.53" cy="231.85" r="3.0" fill="#6b4c9a"/>
+  <circle cx="109.05" cy="185.01" r="3.0" fill="#6b4c9a"/>
+  <circle cx="150.11" cy="105.8" r="3.0" fill="#6b4c9a"/>
+  <circle cx="211.68" cy="92.42" r="3.0" fill="#6b4c9a"/>
+  <circle cx="293.79" cy="84.92" r="3.0" fill="#6b4c9a"/>
+  <circle cx="458.0" cy="84.01" r="3.0" fill="#6b4c9a"/>
+  <polyline fill="none" stroke="#b84a39" stroke-width="3.2" points="68.0,271.73 88.53,212.0 109.05,160.8 150.11,84.0 211.68,84.0 293.79,84.0 458.0,84.0"/>
+  <circle cx="68.0" cy="271.73" r="4.0" fill="#b84a39"/>
+  <circle cx="68.0" cy="271.73" r="1.8" fill="#ffffff"/>
+  <circle cx="88.53" cy="212.0" r="4.0" fill="#b84a39"/>
+  <circle cx="88.53" cy="212.0" r="1.8" fill="#ffffff"/>
+  <circle cx="109.05" cy="160.8" r="4.0" fill="#b84a39"/>
+  <circle cx="109.05" cy="160.8" r="1.8" fill="#ffffff"/>
+  <circle cx="150.11" cy="84.0" r="4.0" fill="#b84a39"/>
+  <circle cx="150.11" cy="84.0" r="1.8" fill="#ffffff"/>
+  <circle cx="211.68" cy="84.0" r="4.0" fill="#b84a39"/>
+  <circle cx="211.68" cy="84.0" r="1.8" fill="#ffffff"/>
+  <circle cx="293.79" cy="84.0" r="4.0" fill="#b84a39"/>
+  <circle cx="293.79" cy="84.0" r="1.8" fill="#ffffff"/>
+  <circle cx="458.0" cy="84.0" r="4.0" fill="#b84a39"/>
+  <circle cx="458.0" cy="84.0" r="1.8" fill="#ffffff"/>
+  <polyline fill="none" stroke="#1b6f6a" stroke-width="2" stroke-dasharray="6,5" points="68.0,271.73 88.53,212.0 109.05,160.8 150.11,84.0 211.68,84.0 293.79,84.0 458.0,84.0"/>
+  <rect x="252.74" y="178.72" width="194" height="92" rx="4" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="260.74" y="195.72" font-size="10.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Exact values at primary b = 10:</text>
+  <text x="260.74" y="212.72" font-size="10.2" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#b84a39">B = C = 1.000 (B - C = 0)</text>
+  <text x="260.74" y="228.72" font-size="10.2" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#6b4c9a">D = 0.915 &gt; D_vx = 0.831 (retry A fails)</text>
+  <text x="260.74" y="244.72" font-size="10.2" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">E = 393/650 (0.605)</text>
+  <text x="260.74" y="260.72" font-size="10.2" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#1f4e79">A = 2/65 (0.031)</text>
+  <text x="542" y="72" font-size="12.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Panel B: schema-h (24/360 fresh FR: 0 retry A, 24 retry V)</text>
+  <rect x="542" y="84" width="390" height="256" fill="none" stroke="#374151" stroke-width="1"/>
+  <line x1="538" y1="340.0" x2="542" y2="340.0" stroke="#374151"/>
+  <text x="534" y="344.0" text-anchor="end" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">0.00</text>
+  <line x1="542" y1="276.0" x2="932" y2="276.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="538" y1="276.0" x2="542" y2="276.0" stroke="#374151"/>
+  <text x="534" y="280.0" text-anchor="end" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">0.25</text>
+  <line x1="542" y1="212.0" x2="932" y2="212.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="538" y1="212.0" x2="542" y2="212.0" stroke="#374151"/>
+  <text x="534" y="216.0" text-anchor="end" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">0.50</text>
+  <line x1="542" y1="148.0" x2="932" y2="148.0" stroke="#e5e7eb" stroke-width="1"/>
+  <line x1="538" y1="148.0" x2="542" y2="148.0" stroke="#374151"/>
+  <text x="534" y="152.0" text-anchor="end" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">0.75</text>
+  <line x1="538" y1="84.0" x2="542" y2="84.0" stroke="#374151"/>
+  <text x="534" y="88.0" text-anchor="end" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">1.00</text>
+  <line x1="624.11" y1="84" x2="624.11" y2="340" stroke="#9ca3af" stroke-width="1" stroke-dasharray="3,3"/>
+  <line x1="542.0" y1="340" x2="542.0" y2="344" stroke="#374151"/>
+  <text x="542.0" y="357" text-anchor="middle" font-size="11" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">2</text>
+  <line x1="562.53" y1="340" x2="562.53" y2="344" stroke="#374151"/>
+  <text x="562.53" y="357" text-anchor="middle" font-size="11" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">4</text>
+  <line x1="583.05" y1="340" x2="583.05" y2="344" stroke="#374151"/>
+  <text x="583.05" y="357" text-anchor="middle" font-size="11" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">6</text>
+  <line x1="624.11" y1="340" x2="624.11" y2="344" stroke="#374151"/>
+  <text x="624.11" y="357" text-anchor="middle" font-size="11" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">10</text>
+  <line x1="685.68" y1="340" x2="685.68" y2="344" stroke="#374151"/>
+  <text x="685.68" y="357" text-anchor="middle" font-size="11" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">16</text>
+  <line x1="767.79" y1="340" x2="767.79" y2="344" stroke="#374151"/>
+  <text x="767.79" y="357" text-anchor="middle" font-size="11" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">24</text>
+  <line x1="932.0" y1="340" x2="932.0" y2="344" stroke="#374151"/>
+  <text x="932.0" y="357" text-anchor="middle" font-size="11" font-weight="400" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#374151">40</text>
+  <text x="737" y="376" text-anchor="middle" font-size="12" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Checks per suite (budget b)</text>
+  <polyline fill="none" stroke="#1f4e79" stroke-width="2" points="542.0,338.42 562.53,336.85 583.05,335.27 624.11,332.12 685.68,327.4 767.79,321.1 932.0,308.49"/>
+  <circle cx="542.0" cy="338.42" r="3.0" fill="#1f4e79"/>
+  <circle cx="562.53" cy="336.85" r="3.0" fill="#1f4e79"/>
+  <circle cx="583.05" cy="335.27" r="3.0" fill="#1f4e79"/>
+  <circle cx="624.11" cy="332.12" r="3.0" fill="#1f4e79"/>
+  <circle cx="685.68" cy="327.4" r="3.0" fill="#1f4e79"/>
+  <circle cx="767.79" cy="321.1" r="3.0" fill="#1f4e79"/>
+  <circle cx="932.0" cy="308.49" r="3.0" fill="#1f4e79"/>
+  <polyline fill="none" stroke="#4b5563" stroke-width="1.9" stroke-dasharray="3,3" points="542.0,313.61 562.53,287.62 583.05,261.62 624.11,210.42 685.68,166.43 767.79,126.93 932.0,94.58"/>
+  <circle cx="542.0" cy="313.61" r="2.8" fill="#4b5563"/>
+  <circle cx="562.53" cy="287.62" r="2.8" fill="#4b5563"/>
+  <circle cx="583.05" cy="261.62" r="2.8" fill="#4b5563"/>
+  <circle cx="624.11" cy="210.42" r="2.8" fill="#4b5563"/>
+  <circle cx="685.68" cy="166.43" r="2.8" fill="#4b5563"/>
+  <circle cx="767.79" cy="126.93" r="2.8" fill="#4b5563"/>
+  <circle cx="932.0" cy="94.58" r="2.8" fill="#4b5563"/>
+  <polyline fill="none" stroke="#8a6d3b" stroke-width="2" points="542.0,301.33 562.53,262.66 583.05,223.98 624.11,146.64 685.68,117.44 767.79,93.51 932.0,84.5"/>
+  <circle cx="542.0" cy="301.33" r="3.0" fill="#8a6d3b"/>
+  <circle cx="562.53" cy="262.66" r="3.0" fill="#8a6d3b"/>
+  <circle cx="583.05" cy="223.98" r="3.0" fill="#8a6d3b"/>
+  <circle cx="624.11" cy="146.64" r="3.0" fill="#8a6d3b"/>
+  <circle cx="685.68" cy="117.44" r="3.0" fill="#8a6d3b"/>
+  <circle cx="767.79" cy="93.51" r="3.0" fill="#8a6d3b"/>
+  <circle cx="932.0" cy="84.5" r="3.0" fill="#8a6d3b"/>
+  <polyline fill="none" stroke="#6b4c9a" stroke-width="2" points="542.0,311.4 562.53,282.79 583.05,254.19 624.11,196.98 685.68,158.24 767.79,121.09 932.0,92.07"/>
+  <circle cx="542.0" cy="311.4" r="3.0" fill="#6b4c9a"/>
+  <circle cx="562.53" cy="282.79" r="3.0" fill="#6b4c9a"/>
+  <circle cx="583.05" cy="254.19" r="3.0" fill="#6b4c9a"/>
+  <circle cx="624.11" cy="196.98" r="3.0" fill="#6b4c9a"/>
+  <circle cx="685.68" cy="158.24" r="3.0" fill="#6b4c9a"/>
+  <circle cx="767.79" cy="121.09" r="3.0" fill="#6b4c9a"/>
+  <circle cx="932.0" cy="92.07" r="3.0" fill="#6b4c9a"/>
+  <polyline fill="none" stroke="#b84a39" stroke-width="3.2" points="542.0,288.8 562.53,237.6 583.05,186.4 624.11,84.0 685.68,84.0 767.79,84.0 932.0,84.0"/>
+  <circle cx="542.0" cy="288.8" r="4.0" fill="#b84a39"/>
+  <circle cx="542.0" cy="288.8" r="1.8" fill="#ffffff"/>
+  <circle cx="562.53" cy="237.6" r="4.0" fill="#b84a39"/>
+  <circle cx="562.53" cy="237.6" r="1.8" fill="#ffffff"/>
+  <circle cx="583.05" cy="186.4" r="4.0" fill="#b84a39"/>
+  <circle cx="583.05" cy="186.4" r="1.8" fill="#ffffff"/>
+  <circle cx="624.11" cy="84.0" r="4.0" fill="#b84a39"/>
+  <circle cx="624.11" cy="84.0" r="1.8" fill="#ffffff"/>
+  <circle cx="685.68" cy="84.0" r="4.0" fill="#b84a39"/>
+  <circle cx="685.68" cy="84.0" r="1.8" fill="#ffffff"/>
+  <circle cx="767.79" cy="84.0" r="4.0" fill="#b84a39"/>
+  <circle cx="767.79" cy="84.0" r="1.8" fill="#ffffff"/>
+  <circle cx="932.0" cy="84.0" r="4.0" fill="#b84a39"/>
+  <circle cx="932.0" cy="84.0" r="1.8" fill="#ffffff"/>
+  <polyline fill="none" stroke="#1b6f6a" stroke-width="2" stroke-dasharray="6,5" points="542.0,288.8 562.53,237.6 583.05,186.4 624.11,84.0 685.68,84.0 767.79,84.0 932.0,84.0"/>
+  <rect x="726.74" y="178.72" width="194" height="92" rx="4" fill="#ffffff" stroke="#d1d5db"/>
+  <text x="734.74" y="195.72" font-size="10.5" font-weight="600" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Exact values at primary b = 10:</text>
+  <text x="734.74" y="212.72" font-size="10.2" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#b84a39">B = C = 1.000 (B - C = 0)</text>
+  <text x="734.74" y="228.72" font-size="10.2" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#6b4c9a">D_vx = 0.755 &gt; D = 0.559 (retry A passes)</text>
+  <text x="734.74" y="244.72" font-size="10.2" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#4b5563">E = 329/650 (0.506)</text>
+  <text x="734.74" y="260.72" font-size="10.2" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#1f4e79">A = 2/65 (0.031)</text>
+  <rect x="24" y="392" width="932" height="58" rx="4" fill="#f9fafb" stroke="#d1d5db"/>
+  <line x1="40" y1="411" x2="70" y2="411" stroke="#b84a39" stroke-width="3.2"/>
+  <line x1="40" y1="411" x2="70" y2="411" stroke="#1b6f6a" stroke-width="2" stroke-dasharray="5,4"/>
+  <circle cx="55" cy="411" r="3.8" fill="#b84a39"/><circle cx="55" cy="411" r="1.8" fill="#ffffff"/>
+  <text x="78" y="415" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Arms B (paired V, X) and C (unpaired V, X): identical at all budgets</text>
+  <line x1="510" y1="411" x2="536" y2="411" stroke="#6b4c9a" stroke-width="2"/><circle cx="523" cy="411" r="3" fill="#6b4c9a"/>
+  <text x="544" y="415" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Arm D: uniform over A, V, X (72/task)</text>
+  <line x1="40" y1="434" x2="66" y2="434" stroke="#8a6d3b" stroke-width="2"/><circle cx="53" cy="434" r="3" fill="#8a6d3b"/>
+  <text x="74" y="438" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Arm D_vx: uniform over V, X (48/task)</text>
+  <line x1="316" y1="434" x2="342" y2="434" stroke="#4b5563" stroke-width="1.9" stroke-dasharray="3,3"/><circle cx="329" cy="434" r="2.8" fill="#4b5563"/>
+  <text x="350" y="438" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Arm E: exact 50/50 A+B hybrid (b=2 mixture)</text>
+  <line x1="650" y1="434" x2="676" y2="434" stroke="#1f4e79" stroke-width="2"/><circle cx="663" cy="434" r="3" fill="#1f4e79"/>
+  <text x="684" y="438" font-size="11" font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif" fill="#111827">Arm A: archive original test (335 cases)</text>
+</svg>
